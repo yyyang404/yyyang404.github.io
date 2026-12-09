@@ -44,7 +44,7 @@
   --font-body: "XCharterWeb", serif;
   --font-heading: "ProductSansWeb", "CarlitoWeb", sans-serif;
   --font-ui: "CarlitoWeb", sans-serif;
-  --paper-meta-gap: 5px;
+  --paper-meta-gap: 3px;
   --section-heading-gap: 16px;
   --section-divider-gap: 28px;
   --entry-gap: 24px;
@@ -669,11 +669,12 @@ a:focus-visible,
 }
 
 .pub-item .author-line {
-  margin-top: 6px;
+  margin-top: 4px;
 }
 
 .pub-item .paper-meta {
   margin-top: var(--paper-meta-gap);
+  line-height: 1.4;
   font-weight: 700;
 }
 
@@ -701,6 +702,7 @@ a:focus-visible,
   gap: 4px 6px;
   font-family: var(--font-body);
   font-size: 15px;
+  line-height: 1.4;
 }
 
 .paper-link {
@@ -718,7 +720,15 @@ a:focus-visible,
 
 .paper-adoption-note {
   margin-top: var(--paper-meta-gap);
+  font-family: var(--font-body);
+  font-size: 14.5px;
+  line-height: 1.4;
   color: var(--muted);
+}
+
+.paper-adoption-note a {
+  font-size: inherit;
+  line-height: inherit;
 }
 
 .paper-links a,
@@ -734,7 +744,8 @@ a:focus-visible,
 }
 
 .paper-summary {
-  margin: 10px 0 0;
+  margin: 6px 0 0;
+  line-height: 1.55;
 }
 
 .publication-header {
