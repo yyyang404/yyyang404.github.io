@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Copy a dated English CV into the homepage archive and latest download."""
+"""Copy a dated English CV into the homepage archive and primary download."""
 
 import argparse
 from pathlib import Path
@@ -22,8 +22,8 @@ def main():
     archive = destination / source.name
     if source != archive:
         shutil.copy2(source, archive)
-    shutil.copy2(archive, destination / "CV_Mingyu_Ouyang_latest.pdf")
-    print(f"Updated {archive.name} and CV_Mingyu_Ouyang_latest.pdf")
+    shutil.copy2(archive, destination / "CV_Mingyu_Ouyang.pdf")
+    print(f"Updated {archive.name} and CV_Mingyu_Ouyang.pdf")
 
 
 if __name__ == "__main__":
