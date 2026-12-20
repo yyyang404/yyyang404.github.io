@@ -303,19 +303,51 @@ hr {
   flex-direction: column;
   align-items: center;
   gap: 2px;
-  line-height: 1.85;
+  line-height: 22px;
   text-align: center;
 }
 
 .link-strip-row {
   display: flex;
-  align-items: baseline;
+  align-items: center;
   width: max-content;
-  gap: 4px;
+  gap: 6px;
 }
 
 .link-strip a {
   line-height: inherit;
+}
+
+.icon-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.ui-icon {
+  width: 13.5px;
+  height: 13.5px;
+  flex: none;
+  display: inline-block;
+  opacity: 0.85;
+  transition: opacity 140ms ease, transform 140ms ease;
+}
+
+.ui-icon--scholar {
+  width: 18px;
+  height: 14px;
+}
+
+.icon-link:hover .ui-icon {
+  opacity: 1;
+  transform: translateY(-0.5px);
+}
+
+.link-sep {
+  color: var(--muted);
+  font-family: var(--font-ui);
+  opacity: 0.42;
+  user-select: none;
 }
 
 .nowrap,
@@ -695,27 +727,52 @@ a:focus-visible,
 }
 
 .paper-links {
-  margin: var(--paper-meta-gap) 0 0;
+  margin: 5px 0 0;
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 4px 6px;
-  font-family: var(--font-body);
-  font-size: 15px;
+  gap: 4px 7px;
+  font-family: var(--font-ui);
+  font-size: 14.5px;
   line-height: 1.4;
 }
 
 .paper-link {
   display: inline-flex;
   align-items: center;
-  gap: 4px;
+  gap: 7px;
   white-space: nowrap;
 }
 
-.paper-link > span {
-  color: var(--muted);
-  font-family: var(--font-ui);
-  margin-left: 2px;
+.paper-link a {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font-family: inherit;
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.paper-icon {
+  width: 13.5px;
+  height: 13.5px;
+  flex: none;
+  display: inline-block;
+  opacity: 0.88;
+  transition: opacity 140ms ease, transform 140ms ease;
+}
+
+.paper-icon--poster {
+  width: 15px;
+}
+
+.paper-icon--slides {
+  width: 15.5px;
+}
+
+.paper-link a:hover .paper-icon {
+  opacity: 1;
+  transform: translateY(-0.5px);
 }
 
 .paper-adoption-note {
@@ -826,9 +883,16 @@ a:focus-visible,
   }
 
   .paper-thumb--image,
+  .ui-icon,
+  .paper-icon,
   .previous-experience-toggle::after,
   .news-archive > summary::after {
     transition: none;
+  }
+
+  .icon-link:hover .ui-icon,
+  .paper-link a:hover .paper-icon {
+    transform: none;
   }
 }
 
